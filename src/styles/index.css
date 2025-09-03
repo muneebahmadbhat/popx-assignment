@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+.app-shell {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+  background: #fafafa;
+}
+
+.phone {
+  width: 360px;
+  height: 780px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 24px 60px rgba(2,6,23,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Landing content area aligned toward bottom like XD */
+.content-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 28px 20px 12px 20px;
+}
+
+.title {
+  font-weight: 700;
+  font-size: 18px;
+  color: #0f172a;
+}
+
+.subtitle {
+  color: rgba(15,23,42,0.6);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: linear-gradient(180deg,#7c3aed,#6b21a8);
+  color: white;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 600;
+  display: block;
+  text-align: center;
+  box-shadow: 0 8px 18px rgba(107,33,168,0.18);
+}
+
+.btn-ghost {
+  background: #EDE9FE;
+  color: #3C096C;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-weight: 600;
+  display: block;
+  text-align: center;
+  margin-top: 8px;
+}
+
+/* Bottom navigation bar matching the XD mark */
+.footer-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 10px 18px;
+  border-top: 1px solid #f3f4f6;
+  background: transparent;
+}
+
+.page-counter {
+  font-size: 13px;
+  color: rgba(15,23,42,0.7);
+  margin: 0 6px;
+}
+.footer-button.disabled { opacity: 0.35; pointer-events: none; }
+
+/* small icon button */
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 8px;
+  background: transparent;
+}
